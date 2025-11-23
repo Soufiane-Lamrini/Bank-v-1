@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lmrin\\Desktop\\Courses 7\\Projet 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF3866CC-4E79-4A81-ACBA-63536A983DC0}|Projets 1.vcxproj|C:\\Users\\lmrin\\Desktop\\Courses 7\\Projet 1\\Projets 1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DF3866CC-4E79-4A81-ACBA-63536A983DC0}|Projets 1.vcxproj|solutionrelative:Projets 1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Projets 1.cpp",
+              "DocumentMoniker": "C:\\Users\\lmrin\\Desktop\\Courses 7\\Projet 1\\Projets 1.cpp",
+              "RelativeDocumentMoniker": "Projets 1.cpp",
+              "ToolTip": "C:\\Users\\lmrin\\Desktop\\Courses 7\\Projet 1\\Projets 1.cpp",
+              "RelativeToolTip": "Projets 1.cpp",
+              "ViewState": "AgIAAKIBAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-25T17:22:13.574Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
